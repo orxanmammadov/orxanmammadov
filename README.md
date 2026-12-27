@@ -6,7 +6,7 @@ I build tools for multilingual apps and fix bugs in JavaScript libraries. I work
 
 A translation can read perfectly and still break an app. If `Hello, {{name}}` becomes `Merhaba, {{ad}}`, the app still supplies `name`. I built DizeLint to catch mistakes like this before release.
 
-[Try the offline editor](https://github.com/orxanmammadov/dizelint#try-it-offline) · [Check translations in GitHub Actions](https://github.com/orxanmammadov/dizelint#check-a-pull-request-with-github-actions)
+[Try DizeLint in your browser](https://orxanmammadov.github.io/dizelint/) · [Check translations in GitHub Actions](https://github.com/orxanmammadov/dizelint#check-a-pull-request-with-github-actions)
 
 ## Selected contributions
 
