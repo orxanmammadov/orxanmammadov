@@ -4,6 +4,9 @@ I build developer tools and contribute to open source libraries. I like bugs tha
 
 ## Tools
 
+**[PortScope](https://github.com/orxanmammadov/portscope)** · Rust
+Find which process is listening on a TCP port, watch a service restart, or check for port conflicts in a script. [Download for Windows, Linux and macOS](https://github.com/orxanmammadov/portscope/releases/latest)
+
 **[case-delta](https://github.com/orxanmammadov/case-delta)** · Python  
 Compares JUnit XML reports by test name, class and suite. A new failure stops CI even when another test recovers. [See the example](https://github.com/orxanmammadov/case-delta#try-it)
 
