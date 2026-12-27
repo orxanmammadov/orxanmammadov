@@ -2,7 +2,7 @@
 
 Software engineer in Baku, Azerbaijan. I build small developer tools that catch problems other checks miss, and I fix bugs in the open source libraries around them.
 
-[![DizeLint finds broken translations in an app](https://raw.githubusercontent.com/orxanmammadov/dizelint/main/preview.png)](https://orxanmammadov.github.io/dizelint/)
+[![DizeLint finds broken translations in an app](https://raw.githubusercontent.com/orxanmammadov/dizelint/main/social.png)](https://orxanmammadov.github.io/dizelint/)
 
 ## Tools
 
